@@ -1,0 +1,8 @@
+page,violations,passes,minor,moderate,serious,critical,status
+"ev-smartcharge_en","6","28","0","0","4","2","Has Issues ⚠️"
+"ev-smartcharge_es","6","27","0","0","4","2","Has Issues ⚠️"
+"home-page_en","5","27","0","0","4","1","Has Issues ⚠️"
+"home-page_es","5","27","0","0","4","1","Has Issues ⚠️"
+"sun-storage-rebate_en","4","29","0","0","3","1","Has Issues ⚠️"
+"sun-storage-rebate_es","3","29","0","0","2","1","Has Issues ⚠️"
+"sun-storage-rebate_zh","3","28","0","0","2","1","Has Issues ⚠️"
