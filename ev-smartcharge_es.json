@@ -7,13 +7,13 @@
     "name": "axe"
   },
   "testEnvironment": {
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/141.0.7390.37 Safari/537.36",
     "windowWidth": 1366,
     "windowHeight": 900,
     "orientationAngle": 0,
     "orientationType": "landscape-primary"
   },
-  "timestamp": "2025-10-14T23:01:48.628Z",
+  "timestamp": "2025-10-16T18:10:10.039Z",
   "url": "https://cleanpoweralliance.org/es/programa-evsmartcharge/",
   "toolOptions": {
     "runOnly": {
@@ -933,7 +933,7 @@
           "all": [],
           "none": [],
           "impact": null,
-          "html": "<body class=\"wp-singular page-template-default page page-id-48402 page-parent wp-theme-generator wp-child-theme-generator-child page-programa-evsmartcharge elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-48402 e--ua-blink e--ua-chrome e--ua-webkit\" data-elementor-device-mode=\"tablet_extra\">",
+          "html": "<body class=\"wp-singular page-template-default page page-id-48402 page-parent wp-theme-generator wp-child-theme-generator-child page-programa-evsmartcharge elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-48402 e--ua-blink e--ua-webkit\" data-elementor-device-mode=\"tablet_extra\">",
           "target": [
             "body"
           ]
@@ -2878,7 +2878,7 @@
           ],
           "none": [],
           "impact": null,
-          "html": "<div class=\"owl-stage\" style=\"transform: translate3d(0px, 0px, 0px); transition: all; width: 1352px;\">",
+          "html": "<div class=\"owl-stage\" style=\"transform: translate3d(0px, 0px, 0px); transition: all; width: 1366px;\">",
           "target": [
             ".owl-height > .owl-stage"
           ]
@@ -2910,7 +2910,7 @@
           ],
           "none": [],
           "impact": null,
-          "html": "<div class=\"owl-item active\" style=\"width: 1351.2px;\">",
+          "html": "<div class=\"owl-item active\" style=\"width: 1366px;\">",
           "target": [
             ".owl-height > .owl-stage > .owl-item.active"
           ]
@@ -8924,11 +8924,11 @@
               "data": {
                 "minSize": 24,
                 "width": 180,
-                "height": 55.6
+                "height": 56
               },
               "relatedNodes": [],
               "impact": "serious",
-              "message": "Control has sufficient size (180px by 55.6px, should be at least 24px by 24px)"
+              "message": "Control has sufficient size (180px by 56px, should be at least 24px by 24px)"
             },
             {
               "id": "target-offset",
@@ -8997,12 +8997,12 @@
               "id": "target-size",
               "data": {
                 "minSize": 24,
-                "width": 247.4,
-                "height": 50.3
+                "width": 247.8,
+                "height": 50.7
               },
               "relatedNodes": [],
               "impact": "serious",
-              "message": "Control has sufficient size (247.4px by 50.3px, should be at least 24px by 24px)"
+              "message": "Control has sufficient size (247.8px by 50.7px, should be at least 24px by 24px)"
             },
             {
               "id": "target-offset",
@@ -9030,11 +9030,11 @@
               "data": {
                 "minSize": 24,
                 "width": 62,
-                "height": 66.8
+                "height": 67
               },
               "relatedNodes": [],
               "impact": "serious",
-              "message": "Control has sufficient size (62px by 66.8px, should be at least 24px by 24px)"
+              "message": "Control has sufficient size (62px by 67px, should be at least 24px by 24px)"
             },
             {
               "id": "target-offset",
@@ -9062,11 +9062,11 @@
               "data": {
                 "minSize": 24,
                 "width": 62,
-                "height": 66.8
+                "height": 67
               },
               "relatedNodes": [],
               "impact": "serious",
-              "message": "Control has sufficient size (62px by 66.8px, should be at least 24px by 24px)"
+              "message": "Control has sufficient size (62px by 67px, should be at least 24px by 24px)"
             },
             {
               "id": "target-offset",
@@ -9093,12 +9093,12 @@
               "id": "target-size",
               "data": {
                 "minSize": 24,
-                "width": 276.8,
-                "height": 51.6
+                "width": 277.2,
+                "height": 52
               },
               "relatedNodes": [],
               "impact": "serious",
-              "message": "Control has sufficient size (276.8px by 51.6px, should be at least 24px by 24px)"
+              "message": "Control has sufficient size (277.2px by 52px, should be at least 24px by 24px)"
             },
             {
               "id": "target-offset",
@@ -9125,12 +9125,12 @@
               "id": "target-size",
               "data": {
                 "minSize": 24,
-                "width": 198.4,
-                "height": 50.3
+                "width": 198.8,
+                "height": 50.7
               },
               "relatedNodes": [],
               "impact": "serious",
-              "message": "Control has sufficient size (198.4px by 50.3px, should be at least 24px by 24px)"
+              "message": "Control has sufficient size (198.8px by 50.7px, should be at least 24px by 24px)"
             },
             {
               "id": "target-offset",
@@ -9157,12 +9157,12 @@
               "id": "target-size",
               "data": {
                 "minSize": 24,
-                "width": 190.8,
-                "height": 50.3
+                "width": 191.2,
+                "height": 50.7
               },
               "relatedNodes": [],
               "impact": "serious",
-              "message": "Control has sufficient size (190.8px by 50.3px, should be at least 24px by 24px)"
+              "message": "Control has sufficient size (191.2px by 50.7px, should be at least 24px by 24px)"
             },
             {
               "id": "target-offset",
@@ -9190,11 +9190,11 @@
               "data": {
                 "minSize": 24,
                 "width": 280,
-                "height": 114.4
+                "height": 115
               },
               "relatedNodes": [],
               "impact": "serious",
-              "message": "Control has sufficient size (280px by 114.4px, should be at least 24px by 24px)"
+              "message": "Control has sufficient size (280px by 115px, should be at least 24px by 24px)"
             },
             {
               "id": "target-offset",
@@ -9222,11 +9222,11 @@
               "data": {
                 "minSize": 24,
                 "width": 280,
-                "height": 114.4
+                "height": 115
               },
               "relatedNodes": [],
               "impact": "serious",
-              "message": "Control has sufficient size (280px by 114.4px, should be at least 24px by 24px)"
+              "message": "Control has sufficient size (280px by 115px, should be at least 24px by 24px)"
             },
             {
               "id": "target-offset",
@@ -9254,11 +9254,11 @@
               "data": {
                 "minSize": 24,
                 "width": 280,
-                "height": 114.4
+                "height": 115
               },
               "relatedNodes": [],
               "impact": "serious",
-              "message": "Control has sufficient size (280px by 114.4px, should be at least 24px by 24px)"
+              "message": "Control has sufficient size (280px by 115px, should be at least 24px by 24px)"
             },
             {
               "id": "target-offset",
@@ -9286,11 +9286,11 @@
               "data": {
                 "minSize": 24,
                 "width": 280,
-                "height": 114.4
+                "height": 115
               },
               "relatedNodes": [],
               "impact": "serious",
-              "message": "Control has sufficient size (280px by 114.4px, should be at least 24px by 24px)"
+              "message": "Control has sufficient size (280px by 115px, should be at least 24px by 24px)"
             },
             {
               "id": "target-offset",
@@ -9318,11 +9318,11 @@
               "data": {
                 "minSize": 24,
                 "width": 150,
-                "height": 50.3
+                "height": 50.7
               },
               "relatedNodes": [],
               "impact": "serious",
-              "message": "Control has sufficient size (150px by 50.3px, should be at least 24px by 24px)"
+              "message": "Control has sufficient size (150px by 50.7px, should be at least 24px by 24px)"
             },
             {
               "id": "target-offset",
@@ -9349,12 +9349,12 @@
               "id": "target-size",
               "data": {
                 "minSize": 24,
-                "width": 236.9,
-                "height": 50.3
+                "width": 237.3,
+                "height": 50.7
               },
               "relatedNodes": [],
               "impact": "serious",
-              "message": "Control has sufficient size (236.9px by 50.3px, should be at least 24px by 24px)"
+              "message": "Control has sufficient size (237.3px by 50.7px, should be at least 24px by 24px)"
             },
             {
               "id": "target-offset",
@@ -9382,11 +9382,11 @@
               "data": {
                 "minSize": 24,
                 "width": 150,
-                "height": 50.3
+                "height": 50.7
               },
               "relatedNodes": [],
               "impact": "serious",
-              "message": "Control has sufficient size (150px by 50.3px, should be at least 24px by 24px)"
+              "message": "Control has sufficient size (150px by 50.7px, should be at least 24px by 24px)"
             },
             {
               "id": "target-offset",
@@ -9413,12 +9413,12 @@
               "id": "target-size",
               "data": {
                 "minSize": 24,
-                "width": 299.8,
+                "width": 304.2,
                 "height": 79
               },
               "relatedNodes": [],
               "impact": "serious",
-              "message": "Control has sufficient size (299.8px by 79px, should be at least 24px by 24px)"
+              "message": "Control has sufficient size (304.2px by 79px, should be at least 24px by 24px)"
             },
             {
               "id": "target-offset",
@@ -9605,12 +9605,12 @@
               "id": "target-size",
               "data": {
                 "minSize": 24,
-                "width": 485.4,
+                "width": 491.3,
                 "height": 44
               },
               "relatedNodes": [],
               "impact": "serious",
-              "message": "Control has sufficient size (485.4px by 44px, should be at least 24px by 24px)"
+              "message": "Control has sufficient size (491.3px by 44px, should be at least 24px by 24px)"
             },
             {
               "id": "target-offset",
@@ -9637,12 +9637,12 @@
               "id": "target-size",
               "data": {
                 "minSize": 24,
-                "width": 501.4,
-                "height": 67.2
+                "width": 507.3,
+                "height": 68
               },
               "relatedNodes": [],
               "impact": "serious",
-              "message": "Control has sufficient size (501.4px by 67.2px, should be at least 24px by 24px)"
+              "message": "Control has sufficient size (507.3px by 68px, should be at least 24px by 24px)"
             },
             {
               "id": "target-offset",
@@ -10783,7 +10783,7 @@
               },
               "relatedNodes": [
                 {
-                  "html": "<body class=\"wp-singular page-template-default page page-id-48402 page-parent wp-theme-generator wp-child-theme-generator-child page-programa-evsmartcharge elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-48402 e--ua-blink e--ua-chrome e--ua-webkit\" data-elementor-device-mode=\"tablet_extra\">",
+                  "html": "<body class=\"wp-singular page-template-default page page-id-48402 page-parent wp-theme-generator wp-child-theme-generator-child page-programa-evsmartcharge elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-48402 e--ua-blink e--ua-webkit\" data-elementor-device-mode=\"tablet_extra\">",
                   "target": [
                     "body"
                   ]
@@ -10817,7 +10817,7 @@
               },
               "relatedNodes": [
                 {
-                  "html": "<body class=\"wp-singular page-template-default page page-id-48402 page-parent wp-theme-generator wp-child-theme-generator-child page-programa-evsmartcharge elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-48402 e--ua-blink e--ua-chrome e--ua-webkit\" data-elementor-device-mode=\"tablet_extra\">",
+                  "html": "<body class=\"wp-singular page-template-default page page-id-48402 page-parent wp-theme-generator wp-child-theme-generator-child page-programa-evsmartcharge elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-48402 e--ua-blink e--ua-webkit\" data-elementor-device-mode=\"tablet_extra\">",
                   "target": [
                     "body"
                   ]
@@ -10851,7 +10851,7 @@
               },
               "relatedNodes": [
                 {
-                  "html": "<body class=\"wp-singular page-template-default page page-id-48402 page-parent wp-theme-generator wp-child-theme-generator-child page-programa-evsmartcharge elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-48402 e--ua-blink e--ua-chrome e--ua-webkit\" data-elementor-device-mode=\"tablet_extra\">",
+                  "html": "<body class=\"wp-singular page-template-default page page-id-48402 page-parent wp-theme-generator wp-child-theme-generator-child page-programa-evsmartcharge elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-48402 e--ua-blink e--ua-webkit\" data-elementor-device-mode=\"tablet_extra\">",
                   "target": [
                     "body"
                   ]
@@ -10885,7 +10885,7 @@
               },
               "relatedNodes": [
                 {
-                  "html": "<body class=\"wp-singular page-template-default page page-id-48402 page-parent wp-theme-generator wp-child-theme-generator-child page-programa-evsmartcharge elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-48402 e--ua-blink e--ua-chrome e--ua-webkit\" data-elementor-device-mode=\"tablet_extra\">",
+                  "html": "<body class=\"wp-singular page-template-default page page-id-48402 page-parent wp-theme-generator wp-child-theme-generator-child page-programa-evsmartcharge elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-48402 e--ua-blink e--ua-webkit\" data-elementor-device-mode=\"tablet_extra\">",
                   "target": [
                     "body"
                   ]
@@ -10953,7 +10953,7 @@
               },
               "relatedNodes": [
                 {
-                  "html": "<body class=\"wp-singular page-template-default page page-id-48402 page-parent wp-theme-generator wp-child-theme-generator-child page-programa-evsmartcharge elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-48402 e--ua-blink e--ua-chrome e--ua-webkit\" data-elementor-device-mode=\"tablet_extra\">",
+                  "html": "<body class=\"wp-singular page-template-default page page-id-48402 page-parent wp-theme-generator wp-child-theme-generator-child page-programa-evsmartcharge elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-48402 e--ua-blink e--ua-webkit\" data-elementor-device-mode=\"tablet_extra\">",
                   "target": [
                     "body"
                   ]
@@ -10987,7 +10987,7 @@
               },
               "relatedNodes": [
                 {
-                  "html": "<body class=\"wp-singular page-template-default page page-id-48402 page-parent wp-theme-generator wp-child-theme-generator-child page-programa-evsmartcharge elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-48402 e--ua-blink e--ua-chrome e--ua-webkit\" data-elementor-device-mode=\"tablet_extra\">",
+                  "html": "<body class=\"wp-singular page-template-default page page-id-48402 page-parent wp-theme-generator wp-child-theme-generator-child page-programa-evsmartcharge elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-48402 e--ua-blink e--ua-webkit\" data-elementor-device-mode=\"tablet_extra\">",
                   "target": [
                     "body"
                   ]
@@ -11021,7 +11021,7 @@
               },
               "relatedNodes": [
                 {
-                  "html": "<body class=\"wp-singular page-template-default page page-id-48402 page-parent wp-theme-generator wp-child-theme-generator-child page-programa-evsmartcharge elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-48402 e--ua-blink e--ua-chrome e--ua-webkit\" data-elementor-device-mode=\"tablet_extra\">",
+                  "html": "<body class=\"wp-singular page-template-default page page-id-48402 page-parent wp-theme-generator wp-child-theme-generator-child page-programa-evsmartcharge elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-48402 e--ua-blink e--ua-webkit\" data-elementor-device-mode=\"tablet_extra\">",
                   "target": [
                     "body"
                   ]

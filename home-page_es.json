@@ -7,13 +7,13 @@
     "name": "axe"
   },
   "testEnvironment": {
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/141.0.7390.37 Safari/537.36",
     "windowWidth": 1366,
     "windowHeight": 900,
     "orientationAngle": 0,
     "orientationType": "landscape-primary"
   },
-  "timestamp": "2025-10-14T23:01:22.690Z",
+  "timestamp": "2025-10-16T18:09:58.975Z",
   "url": "https://cleanpoweralliance.org/es/espanol/",
   "toolOptions": {
     "runOnly": {
@@ -843,9 +843,9 @@
             }
           ],
           "impact": null,
-          "html": "<button role=\"button\" class=\"owl-dot\"><span></span></button>",
+          "html": "<button role=\"button\" class=\"owl-dot active\"><span></span></button>",
           "target": [
-            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-dots > .owl-dot:nth-child(1)"
+            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-dots > .active.owl-dot"
           ]
         },
         {
@@ -861,9 +861,9 @@
             }
           ],
           "impact": null,
-          "html": "<button role=\"button\" class=\"owl-dot active\"><span></span></button>",
+          "html": "<button role=\"button\" class=\"owl-dot\"><span></span></button>",
           "target": [
-            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-dots > .active.owl-dot"
+            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-dots > .owl-dot:nth-child(2)"
           ]
         },
         {
@@ -933,7 +933,7 @@
           "all": [],
           "none": [],
           "impact": null,
-          "html": "<body class=\"wp-singular page-template-default page page-id-23838 wp-theme-generator wp-child-theme-generator-child page-espanol elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-23838 e--ua-blink e--ua-chrome e--ua-webkit loader_remove\" data-elementor-device-mode=\"tablet_extra\">",
+          "html": "<body class=\"wp-singular page-template-default page page-id-23838 wp-theme-generator wp-child-theme-generator-child page-espanol elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-23838 e--ua-blink e--ua-webkit\" data-elementor-device-mode=\"tablet_extra\">",
           "target": [
             "body"
           ]
@@ -12081,9 +12081,9 @@
           "all": [],
           "none": [],
           "impact": null,
-          "html": "<button role=\"button\" class=\"owl-dot\"><span></span></button>",
+          "html": "<button role=\"button\" class=\"owl-dot active\"><span></span></button>",
           "target": [
-            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-dots > .owl-dot:nth-child(1)"
+            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-dots > .active.owl-dot"
           ]
         },
         {
@@ -12099,9 +12099,9 @@
           "all": [],
           "none": [],
           "impact": null,
-          "html": "<button role=\"button\" class=\"owl-dot active\"><span></span></button>",
+          "html": "<button role=\"button\" class=\"owl-dot\"><span></span></button>",
           "target": [
-            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-dots > .active.owl-dot"
+            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-dots > .owl-dot:nth-child(2)"
           ]
         },
         {
@@ -12215,9 +12215,9 @@
             }
           ],
           "impact": null,
-          "html": "<button role=\"button\" class=\"owl-dot\"><span></span></button>",
+          "html": "<button role=\"button\" class=\"owl-dot active\"><span></span></button>",
           "target": [
-            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-dots > .owl-dot:nth-child(1)"
+            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-dots > .active.owl-dot"
           ]
         },
         {
@@ -12247,9 +12247,9 @@
             }
           ],
           "impact": null,
-          "html": "<button role=\"button\" class=\"owl-dot active\"><span></span></button>",
+          "html": "<button role=\"button\" class=\"owl-dot\"><span></span></button>",
           "target": [
-            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-dots > .active.owl-dot"
+            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-dots > .owl-dot:nth-child(2)"
           ]
         },
         {
@@ -12542,7 +12542,7 @@
           ],
           "none": [],
           "impact": null,
-          "html": "<section class=\"elementor-section elementor-top-section elementor-element elementor-element-77e0cb0e elementor-section-full_width cpa-atf-slider elementor-section-stretched elementor-section-height-default elementor-section-height-default\" data-id=\"77e0cb0e\" data-element_type=\"section\" data-settings=\"{&quot;stretch_section&quot;:&quot;section-stretched&quot;}\" style=\"width: 1351px; left: 0px;\">",
+          "html": "<section class=\"elementor-section elementor-top-section elementor-element elementor-element-77e0cb0e elementor-section-full_width cpa-atf-slider elementor-section-stretched elementor-section-height-default elementor-section-height-default\" data-id=\"77e0cb0e\" data-element_type=\"section\" data-settings=\"{&quot;stretch_section&quot;:&quot;section-stretched&quot;}\" style=\"width: 1366px; left: 0px;\">",
           "target": [
             ".elementor-element-77e0cb0e"
           ]
@@ -12638,7 +12638,7 @@
           ],
           "none": [],
           "impact": null,
-          "html": "<div class=\"owl-stage\" style=\"transform: translate3d(-4053px, 0px, 0px); transition: 0.25s; width: 10808px;\">",
+          "html": "<div class=\"owl-stage\" style=\"transform: translate3d(-2732px, 0px, 0px); transition: all; width: 10928px;\">",
           "target": [
             ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-stage-outer.owl-height > .owl-stage"
           ]
@@ -12670,7 +12670,7 @@
           ],
           "none": [],
           "impact": null,
-          "html": "<div class=\"owl-item active\" style=\"width: 1351px;\">",
+          "html": "<div class=\"owl-item active\" style=\"width: 1366px;\">",
           "target": [
             ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-stage-outer.owl-height > .owl-stage > .active.owl-item"
           ]
@@ -12702,7 +12702,7 @@
           ],
           "none": [],
           "impact": null,
-          "html": "<div class=\"item \" style=\"--block-carousel-content-max-width: 60%; height: 454px; cursor: pointer;\" onclick=\"window.open('https://cleanpoweralliance.org/es/reembolso-por-almacenamiento-solar/', '_blank');\">",
+          "html": "<div class=\"item \" style=\"--block-carousel-content-max-width: 37%; height: 454px; cursor: pointer;\" onclick=\"window.open('https://cleanpoweralliance.org/es/solar-and-battery-access-espanol/', '_blank');\">",
           "target": [
             ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-stage-outer.owl-height > .owl-stage > .active.owl-item > .item"
           ]
@@ -14277,7 +14277,7 @@
           "impact": null,
           "html": "<img data-src=\"https://files.cleanpoweralliance.org/uploads/2025/05/hpbanner1-scaled-b-mobile.jpg\" class=\"owl-lazy w-100\" alt=\"\" src=\"https://files.cleanpoweralliance.org/uploads/2025/05/hpbanner1-scaled-b-mobile.jpg\">",
           "target": [
-            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-stage-outer.owl-height > .owl-stage > .owl-item:nth-child(3) > .item > .block-carousel-image > .block-carousel-image-inner > picture > .owl-lazy[alt=\"\"]:nth-child(2)"
+            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-stage-outer.owl-height > .owl-stage > .active.owl-item > .item > .block-carousel-image > .block-carousel-image-inner > picture > .owl-lazy[alt=\"\"]:nth-child(2)"
           ]
         },
         {
@@ -14310,9 +14310,9 @@
             }
           ],
           "impact": null,
-          "html": "<img data-src=\"https://files.cleanpoweralliance.org/uploads/2024/04/SunRebate_mobile.jpg\" class=\"owl-lazy w-100\" alt=\"\" src=\"https://files.cleanpoweralliance.org/uploads/2024/04/SunRebate_mobile.jpg\">",
+          "html": "<img data-src=\"https://files.cleanpoweralliance.org/uploads/2024/04/SunRebate_mobile.jpg\" class=\"owl-lazy w-100\" alt=\"\">",
           "target": [
-            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-stage-outer.owl-height > .owl-stage > .active.owl-item > .item > .block-carousel-image > .block-carousel-image-inner > picture > .owl-lazy[alt=\"\"]:nth-child(2)"
+            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-stage-outer.owl-height > .owl-stage > .owl-item:nth-child(4) > .item > .block-carousel-image > .block-carousel-image-inner > picture > .owl-lazy[alt=\"\"]:nth-child(2)"
           ]
         },
         {
@@ -14450,7 +14450,7 @@
             }
           ],
           "impact": null,
-          "html": "<img data-src=\"https://files.cleanpoweralliance.org/uploads/2024/04/SunRebate_mobile.jpg\" class=\"owl-lazy w-100\" alt=\"\" src=\"https://files.cleanpoweralliance.org/uploads/2024/04/SunRebate_mobile.jpg\">",
+          "html": "<img data-src=\"https://files.cleanpoweralliance.org/uploads/2024/04/SunRebate_mobile.jpg\" class=\"owl-lazy w-100\" alt=\"\">",
           "target": [
             ".cloned.owl-item:nth-child(8) > .item > .block-carousel-image > .block-carousel-image-inner > picture > .owl-lazy[alt=\"\"]:nth-child(2)"
           ]
@@ -14968,9 +14968,9 @@
             }
           ],
           "impact": null,
-          "html": "<a href=\"#\" class=\"btn btn-secondary-gradient justify-content-center \">\n\t\t\t\t\t\t\t\tAprende más\t\t\t\t\t\t\t</a>",
+          "html": "<a href=\"https://cleanpoweralliance.org/es/programa-evsmartcharge/\" class=\"btn btn-secondary-gradient justify-content-center \">\n\t\t\t\t\t\t\t\tAprende más\t\t\t\t\t\t\t</a>",
           "target": [
-            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-stage-outer.owl-height > .owl-stage > .cloned.owl-item:nth-child(1) > .item > .block-carousel-content > .block-carousel-content-inner.w-100 > .button > .btn-secondary-gradient.btn[href=\"#\"]"
+            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-stage-outer.owl-height > .owl-stage > .cloned.owl-item:nth-child(1) > .item > .block-carousel-content > .block-carousel-content-inner.w-100 > .button > .btn-secondary-gradient.btn.justify-content-center"
           ]
         },
         {
@@ -14994,9 +14994,9 @@
             }
           ],
           "impact": null,
-          "html": "<a href=\"#\" class=\"btn btn-secondary-gradient justify-content-center \">\n\t\t\t\t\t\t\t\tConozca más sobre nuestras fuentes de energía\t\t\t\t\t\t\t</a>",
+          "html": "<a href=\"https://cleanpoweralliance.org/power-sources/\" class=\"btn btn-secondary-gradient justify-content-center \">\n\t\t\t\t\t\t\t\tConozca más sobre nuestras fuentes de energía\t\t\t\t\t\t\t</a>",
           "target": [
-            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-stage-outer.owl-height > .owl-stage > .cloned.owl-item:nth-child(2) > .item > .block-carousel-content > .block-carousel-content-inner.w-100 > .button > .btn-secondary-gradient.btn[href=\"#\"]"
+            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-stage-outer.owl-height > .owl-stage > .cloned.owl-item:nth-child(2) > .item > .block-carousel-content > .block-carousel-content-inner.w-100 > .button > .btn-secondary-gradient.btn.justify-content-center"
           ]
         },
         {
@@ -15020,9 +15020,9 @@
             }
           ],
           "impact": null,
-          "html": "<a href=\"#\" class=\"btn btn-secondary-gradient justify-content-center \">\n\t\t\t\t\t\t\t\tObtenga más información\t\t\t\t\t\t\t</a>",
+          "html": "<a href=\"https://cleanpoweralliance.org/es/solar-and-battery-access-espanol/\" class=\"btn btn-secondary-gradient justify-content-center \">\n\t\t\t\t\t\t\t\tObtenga más información\t\t\t\t\t\t\t</a>",
           "target": [
-            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-stage-outer.owl-height > .owl-stage > .owl-item:nth-child(3) > .item > .block-carousel-content > .block-carousel-content-inner.w-100 > .button > .btn-secondary-gradient.btn[href=\"#\"]"
+            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-stage-outer.owl-height > .owl-stage > .active.owl-item > .item > .block-carousel-content > .block-carousel-content-inner.w-100 > .button > .btn-secondary-gradient.btn.justify-content-center"
           ]
         },
         {
@@ -15046,9 +15046,9 @@
             }
           ],
           "impact": null,
-          "html": "<a href=\"#\" class=\"btn btn-secondary-gradient justify-content-center \">\n\t\t\t\t\t\t\t\tAprende más\t\t\t\t\t\t\t</a>",
+          "html": "<a href=\"https://cleanpoweralliance.org/es/reembolso-por-almacenamiento-solar/\" class=\"btn btn-secondary-gradient justify-content-center \">\n\t\t\t\t\t\t\t\tAprende más\t\t\t\t\t\t\t</a>",
           "target": [
-            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-stage-outer.owl-height > .owl-stage > .active.owl-item > .item > .block-carousel-content > .block-carousel-content-inner.w-100 > .button > .btn-secondary-gradient.btn[href=\"#\"]"
+            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-stage-outer.owl-height > .owl-stage > .owl-item:nth-child(4) > .item > .block-carousel-content > .block-carousel-content-inner.w-100 > .button > .btn-secondary-gradient.btn.justify-content-center"
           ]
         },
         {
@@ -15072,9 +15072,9 @@
             }
           ],
           "impact": null,
-          "html": "<a href=\"#\" class=\"btn btn-secondary-gradient justify-content-center \">\n\t\t\t\t\t\t\t\tAprende más\t\t\t\t\t\t\t</a>",
+          "html": "<a href=\"https://cleanpoweralliance.org/es/programa-evsmartcharge/\" class=\"btn btn-secondary-gradient justify-content-center \">\n\t\t\t\t\t\t\t\tAprende más\t\t\t\t\t\t\t</a>",
           "target": [
-            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-stage-outer.owl-height > .owl-stage > .owl-item:nth-child(5) > .item > .block-carousel-content > .block-carousel-content-inner.w-100 > .button > .btn-secondary-gradient.btn[href=\"#\"]"
+            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-stage-outer.owl-height > .owl-stage > .owl-item:nth-child(5) > .item > .block-carousel-content > .block-carousel-content-inner.w-100 > .button > .btn-secondary-gradient.btn.justify-content-center"
           ]
         },
         {
@@ -15098,9 +15098,9 @@
             }
           ],
           "impact": null,
-          "html": "<a href=\"#\" class=\"btn btn-secondary-gradient justify-content-center \">\n\t\t\t\t\t\t\t\tConozca más sobre nuestras fuentes de energía\t\t\t\t\t\t\t</a>",
+          "html": "<a href=\"https://cleanpoweralliance.org/power-sources/\" class=\"btn btn-secondary-gradient justify-content-center \">\n\t\t\t\t\t\t\t\tConozca más sobre nuestras fuentes de energía\t\t\t\t\t\t\t</a>",
           "target": [
-            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-stage-outer.owl-height > .owl-stage > .owl-item:nth-child(6) > .item > .block-carousel-content > .block-carousel-content-inner.w-100 > .button > .btn-secondary-gradient.btn[href=\"#\"]"
+            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-stage-outer.owl-height > .owl-stage > .owl-item:nth-child(6) > .item > .block-carousel-content > .block-carousel-content-inner.w-100 > .button > .btn-secondary-gradient.btn.justify-content-center"
           ]
         },
         {
@@ -15124,9 +15124,9 @@
             }
           ],
           "impact": null,
-          "html": "<a href=\"#\" class=\"btn btn-secondary-gradient justify-content-center \">\n\t\t\t\t\t\t\t\tObtenga más información\t\t\t\t\t\t\t</a>",
+          "html": "<a href=\"https://cleanpoweralliance.org/es/solar-and-battery-access-espanol/\" class=\"btn btn-secondary-gradient justify-content-center \">\n\t\t\t\t\t\t\t\tObtenga más información\t\t\t\t\t\t\t</a>",
           "target": [
-            ".cloned.owl-item:nth-child(7) > .item > .block-carousel-content > .block-carousel-content-inner.w-100 > .button > .btn-secondary-gradient.btn[href=\"#\"]"
+            ".cloned.owl-item:nth-child(7) > .item > .block-carousel-content > .block-carousel-content-inner.w-100 > .button > .btn-secondary-gradient.btn.justify-content-center"
           ]
         },
         {
@@ -15150,9 +15150,9 @@
             }
           ],
           "impact": null,
-          "html": "<a href=\"#\" class=\"btn btn-secondary-gradient justify-content-center \">\n\t\t\t\t\t\t\t\tAprende más\t\t\t\t\t\t\t</a>",
+          "html": "<a href=\"https://cleanpoweralliance.org/es/reembolso-por-almacenamiento-solar/\" class=\"btn btn-secondary-gradient justify-content-center \">\n\t\t\t\t\t\t\t\tAprende más\t\t\t\t\t\t\t</a>",
           "target": [
-            ".cloned.owl-item:nth-child(8) > .item > .block-carousel-content > .block-carousel-content-inner.w-100 > .button > .btn-secondary-gradient.btn[href=\"#\"]"
+            ".cloned.owl-item:nth-child(8) > .item > .block-carousel-content > .block-carousel-content-inner.w-100 > .button > .btn-secondary-gradient.btn.justify-content-center"
           ]
         },
         {
@@ -16240,9 +16240,9 @@
           "all": [],
           "none": [],
           "impact": null,
-          "html": "<button role=\"button\" class=\"owl-dot\"><span></span></button>",
+          "html": "<button role=\"button\" class=\"owl-dot active\"><span></span></button>",
           "target": [
-            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-dots > .owl-dot:nth-child(1)"
+            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-dots > .active.owl-dot"
           ]
         },
         {
@@ -16258,9 +16258,9 @@
           "all": [],
           "none": [],
           "impact": null,
-          "html": "<button role=\"button\" class=\"owl-dot active\"><span></span></button>",
+          "html": "<button role=\"button\" class=\"owl-dot\"><span></span></button>",
           "target": [
-            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-dots > .active.owl-dot"
+            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-dots > .owl-dot:nth-child(2)"
           ]
         },
         {
@@ -16775,11 +16775,11 @@
               "data": {
                 "minSize": 24,
                 "width": 180,
-                "height": 55.6
+                "height": 56
               },
               "relatedNodes": [],
               "impact": "serious",
-              "message": "Control has sufficient size (180px by 55.6px, should be at least 24px by 24px)"
+              "message": "Control has sufficient size (180px by 56px, should be at least 24px by 24px)"
             },
             {
               "id": "target-offset",
@@ -16795,9 +16795,9 @@
           "all": [],
           "none": [],
           "impact": null,
-          "html": "<a href=\"#\" class=\"btn btn-secondary-gradient justify-content-center \">\n\t\t\t\t\t\t\t\tAprende más\t\t\t\t\t\t\t</a>",
+          "html": "<a href=\"https://cleanpoweralliance.org/es/programa-evsmartcharge/\" class=\"btn btn-secondary-gradient justify-content-center \">\n\t\t\t\t\t\t\t\tAprende más\t\t\t\t\t\t\t</a>",
           "target": [
-            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-stage-outer.owl-height > .owl-stage > .cloned.owl-item:nth-child(1) > .item > .block-carousel-content > .block-carousel-content-inner.w-100 > .button > .btn-secondary-gradient.btn[href=\"#\"]"
+            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-stage-outer.owl-height > .owl-stage > .cloned.owl-item:nth-child(1) > .item > .block-carousel-content > .block-carousel-content-inner.w-100 > .button > .btn-secondary-gradient.btn.justify-content-center"
           ]
         },
         {
@@ -16806,12 +16806,12 @@
               "id": "target-size",
               "data": {
                 "minSize": 24,
-                "width": 452.7,
-                "height": 55.6
+                "width": 453.1,
+                "height": 56
               },
               "relatedNodes": [],
               "impact": "serious",
-              "message": "Control has sufficient size (452.7px by 55.6px, should be at least 24px by 24px)"
+              "message": "Control has sufficient size (453.1px by 56px, should be at least 24px by 24px)"
             },
             {
               "id": "target-offset",
@@ -16827,9 +16827,9 @@
           "all": [],
           "none": [],
           "impact": null,
-          "html": "<a href=\"#\" class=\"btn btn-secondary-gradient justify-content-center \">\n\t\t\t\t\t\t\t\tConozca más sobre nuestras fuentes de energía\t\t\t\t\t\t\t</a>",
+          "html": "<a href=\"https://cleanpoweralliance.org/power-sources/\" class=\"btn btn-secondary-gradient justify-content-center \">\n\t\t\t\t\t\t\t\tConozca más sobre nuestras fuentes de energía\t\t\t\t\t\t\t</a>",
           "target": [
-            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-stage-outer.owl-height > .owl-stage > .cloned.owl-item:nth-child(2) > .item > .block-carousel-content > .block-carousel-content-inner.w-100 > .button > .btn-secondary-gradient.btn[href=\"#\"]"
+            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-stage-outer.owl-height > .owl-stage > .cloned.owl-item:nth-child(2) > .item > .block-carousel-content > .block-carousel-content-inner.w-100 > .button > .btn-secondary-gradient.btn.justify-content-center"
           ]
         },
         {
@@ -16838,12 +16838,12 @@
               "id": "target-size",
               "data": {
                 "minSize": 24,
-                "width": 271.3,
-                "height": 55.6
+                "width": 271.7,
+                "height": 56
               },
               "relatedNodes": [],
               "impact": "serious",
-              "message": "Control has sufficient size (271.3px by 55.6px, should be at least 24px by 24px)"
+              "message": "Control has sufficient size (271.7px by 56px, should be at least 24px by 24px)"
             },
             {
               "id": "target-offset",
@@ -16859,41 +16859,9 @@
           "all": [],
           "none": [],
           "impact": null,
-          "html": "<a href=\"#\" class=\"btn btn-secondary-gradient justify-content-center \">\n\t\t\t\t\t\t\t\tObtenga más información\t\t\t\t\t\t\t</a>",
+          "html": "<a href=\"https://cleanpoweralliance.org/es/solar-and-battery-access-espanol/\" class=\"btn btn-secondary-gradient justify-content-center \">\n\t\t\t\t\t\t\t\tObtenga más información\t\t\t\t\t\t\t</a>",
           "target": [
-            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-stage-outer.owl-height > .owl-stage > .owl-item:nth-child(3) > .item > .block-carousel-content > .block-carousel-content-inner.w-100 > .button > .btn-secondary-gradient.btn[href=\"#\"]"
-          ]
-        },
-        {
-          "any": [
-            {
-              "id": "target-size",
-              "data": {
-                "minSize": 24,
-                "width": 180,
-                "height": 55.6
-              },
-              "relatedNodes": [],
-              "impact": "serious",
-              "message": "Control has sufficient size (180px by 55.6px, should be at least 24px by 24px)"
-            },
-            {
-              "id": "target-offset",
-              "data": {
-                "closestOffset": 24,
-                "minOffset": 24
-              },
-              "relatedNodes": [],
-              "impact": "serious",
-              "message": "Target has sufficient space from its closest neighbors. Safe clickable space has a diameter of 24px which is at least 24px."
-            }
-          ],
-          "all": [],
-          "none": [],
-          "impact": null,
-          "html": "<a href=\"#\" class=\"btn btn-secondary-gradient justify-content-center \">\n\t\t\t\t\t\t\t\tAprende más\t\t\t\t\t\t\t</a>",
-          "target": [
-            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-stage-outer.owl-height > .owl-stage > .active.owl-item > .item > .block-carousel-content > .block-carousel-content-inner.w-100 > .button > .btn-secondary-gradient.btn[href=\"#\"]"
+            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-stage-outer.owl-height > .owl-stage > .active.owl-item > .item > .block-carousel-content > .block-carousel-content-inner.w-100 > .button > .btn-secondary-gradient.btn.justify-content-center"
           ]
         },
         {
@@ -16903,11 +16871,11 @@
               "data": {
                 "minSize": 24,
                 "width": 180,
-                "height": 55.6
+                "height": 56
               },
               "relatedNodes": [],
               "impact": "serious",
-              "message": "Control has sufficient size (180px by 55.6px, should be at least 24px by 24px)"
+              "message": "Control has sufficient size (180px by 56px, should be at least 24px by 24px)"
             },
             {
               "id": "target-offset",
@@ -16923,73 +16891,9 @@
           "all": [],
           "none": [],
           "impact": null,
-          "html": "<a href=\"#\" class=\"btn btn-secondary-gradient justify-content-center \">\n\t\t\t\t\t\t\t\tAprende más\t\t\t\t\t\t\t</a>",
+          "html": "<a href=\"https://cleanpoweralliance.org/es/reembolso-por-almacenamiento-solar/\" class=\"btn btn-secondary-gradient justify-content-center \">\n\t\t\t\t\t\t\t\tAprende más\t\t\t\t\t\t\t</a>",
           "target": [
-            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-stage-outer.owl-height > .owl-stage > .owl-item:nth-child(5) > .item > .block-carousel-content > .block-carousel-content-inner.w-100 > .button > .btn-secondary-gradient.btn[href=\"#\"]"
-          ]
-        },
-        {
-          "any": [
-            {
-              "id": "target-size",
-              "data": {
-                "minSize": 24,
-                "width": 452.7,
-                "height": 55.6
-              },
-              "relatedNodes": [],
-              "impact": "serious",
-              "message": "Control has sufficient size (452.7px by 55.6px, should be at least 24px by 24px)"
-            },
-            {
-              "id": "target-offset",
-              "data": {
-                "closestOffset": 24,
-                "minOffset": 24
-              },
-              "relatedNodes": [],
-              "impact": "serious",
-              "message": "Target has sufficient space from its closest neighbors. Safe clickable space has a diameter of 24px which is at least 24px."
-            }
-          ],
-          "all": [],
-          "none": [],
-          "impact": null,
-          "html": "<a href=\"#\" class=\"btn btn-secondary-gradient justify-content-center \">\n\t\t\t\t\t\t\t\tConozca más sobre nuestras fuentes de energía\t\t\t\t\t\t\t</a>",
-          "target": [
-            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-stage-outer.owl-height > .owl-stage > .owl-item:nth-child(6) > .item > .block-carousel-content > .block-carousel-content-inner.w-100 > .button > .btn-secondary-gradient.btn[href=\"#\"]"
-          ]
-        },
-        {
-          "any": [
-            {
-              "id": "target-size",
-              "data": {
-                "minSize": 24,
-                "width": 271.3,
-                "height": 55.6
-              },
-              "relatedNodes": [],
-              "impact": "serious",
-              "message": "Control has sufficient size (271.3px by 55.6px, should be at least 24px by 24px)"
-            },
-            {
-              "id": "target-offset",
-              "data": {
-                "closestOffset": 24,
-                "minOffset": 24
-              },
-              "relatedNodes": [],
-              "impact": "serious",
-              "message": "Target has sufficient space from its closest neighbors. Safe clickable space has a diameter of 24px which is at least 24px."
-            }
-          ],
-          "all": [],
-          "none": [],
-          "impact": null,
-          "html": "<a href=\"#\" class=\"btn btn-secondary-gradient justify-content-center \">\n\t\t\t\t\t\t\t\tObtenga más información\t\t\t\t\t\t\t</a>",
-          "target": [
-            ".cloned.owl-item:nth-child(7) > .item > .block-carousel-content > .block-carousel-content-inner.w-100 > .button > .btn-secondary-gradient.btn[href=\"#\"]"
+            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-stage-outer.owl-height > .owl-stage > .owl-item:nth-child(4) > .item > .block-carousel-content > .block-carousel-content-inner.w-100 > .button > .btn-secondary-gradient.btn.justify-content-center"
           ]
         },
         {
@@ -16999,11 +16903,11 @@
               "data": {
                 "minSize": 24,
                 "width": 180,
-                "height": 55.6
+                "height": 56
               },
               "relatedNodes": [],
               "impact": "serious",
-              "message": "Control has sufficient size (180px by 55.6px, should be at least 24px by 24px)"
+              "message": "Control has sufficient size (180px by 56px, should be at least 24px by 24px)"
             },
             {
               "id": "target-offset",
@@ -17019,9 +16923,105 @@
           "all": [],
           "none": [],
           "impact": null,
-          "html": "<a href=\"#\" class=\"btn btn-secondary-gradient justify-content-center \">\n\t\t\t\t\t\t\t\tAprende más\t\t\t\t\t\t\t</a>",
+          "html": "<a href=\"https://cleanpoweralliance.org/es/programa-evsmartcharge/\" class=\"btn btn-secondary-gradient justify-content-center \">\n\t\t\t\t\t\t\t\tAprende más\t\t\t\t\t\t\t</a>",
           "target": [
-            ".cloned.owl-item:nth-child(8) > .item > .block-carousel-content > .block-carousel-content-inner.w-100 > .button > .btn-secondary-gradient.btn[href=\"#\"]"
+            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-stage-outer.owl-height > .owl-stage > .owl-item:nth-child(5) > .item > .block-carousel-content > .block-carousel-content-inner.w-100 > .button > .btn-secondary-gradient.btn.justify-content-center"
+          ]
+        },
+        {
+          "any": [
+            {
+              "id": "target-size",
+              "data": {
+                "minSize": 24,
+                "width": 453.1,
+                "height": 56
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Control has sufficient size (453.1px by 56px, should be at least 24px by 24px)"
+            },
+            {
+              "id": "target-offset",
+              "data": {
+                "closestOffset": 24,
+                "minOffset": 24
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Target has sufficient space from its closest neighbors. Safe clickable space has a diameter of 24px which is at least 24px."
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": null,
+          "html": "<a href=\"https://cleanpoweralliance.org/power-sources/\" class=\"btn btn-secondary-gradient justify-content-center \">\n\t\t\t\t\t\t\t\tConozca más sobre nuestras fuentes de energía\t\t\t\t\t\t\t</a>",
+          "target": [
+            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-stage-outer.owl-height > .owl-stage > .owl-item:nth-child(6) > .item > .block-carousel-content > .block-carousel-content-inner.w-100 > .button > .btn-secondary-gradient.btn.justify-content-center"
+          ]
+        },
+        {
+          "any": [
+            {
+              "id": "target-size",
+              "data": {
+                "minSize": 24,
+                "width": 271.7,
+                "height": 56
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Control has sufficient size (271.7px by 56px, should be at least 24px by 24px)"
+            },
+            {
+              "id": "target-offset",
+              "data": {
+                "closestOffset": 24,
+                "minOffset": 24
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Target has sufficient space from its closest neighbors. Safe clickable space has a diameter of 24px which is at least 24px."
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": null,
+          "html": "<a href=\"https://cleanpoweralliance.org/es/solar-and-battery-access-espanol/\" class=\"btn btn-secondary-gradient justify-content-center \">\n\t\t\t\t\t\t\t\tObtenga más información\t\t\t\t\t\t\t</a>",
+          "target": [
+            ".cloned.owl-item:nth-child(7) > .item > .block-carousel-content > .block-carousel-content-inner.w-100 > .button > .btn-secondary-gradient.btn.justify-content-center"
+          ]
+        },
+        {
+          "any": [
+            {
+              "id": "target-size",
+              "data": {
+                "minSize": 24,
+                "width": 180,
+                "height": 56
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Control has sufficient size (180px by 56px, should be at least 24px by 24px)"
+            },
+            {
+              "id": "target-offset",
+              "data": {
+                "closestOffset": 24,
+                "minOffset": 24
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Target has sufficient space from its closest neighbors. Safe clickable space has a diameter of 24px which is at least 24px."
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": null,
+          "html": "<a href=\"https://cleanpoweralliance.org/es/reembolso-por-almacenamiento-solar/\" class=\"btn btn-secondary-gradient justify-content-center \">\n\t\t\t\t\t\t\t\tAprende más\t\t\t\t\t\t\t</a>",
+          "target": [
+            ".cloned.owl-item:nth-child(8) > .item > .block-carousel-content > .block-carousel-content-inner.w-100 > .button > .btn-secondary-gradient.btn.justify-content-center"
           ]
         },
         {
@@ -17127,11 +17127,11 @@
               "data": {
                 "minSize": 24,
                 "width": 284.6,
-                "height": 50.4
+                "height": 50
               },
               "relatedNodes": [],
               "impact": "serious",
-              "message": "Control has sufficient size (284.6px by 50.4px, should be at least 24px by 24px)"
+              "message": "Control has sufficient size (284.6px by 50px, should be at least 24px by 24px)"
             },
             {
               "id": "target-offset",
@@ -17159,11 +17159,11 @@
               "data": {
                 "minSize": 24,
                 "width": 321.3,
-                "height": 50.4
+                "height": 50
               },
               "relatedNodes": [],
               "impact": "serious",
-              "message": "Control has sufficient size (321.3px by 50.4px, should be at least 24px by 24px)"
+              "message": "Control has sufficient size (321.3px by 50px, should be at least 24px by 24px)"
             },
             {
               "id": "target-offset",
@@ -17191,11 +17191,11 @@
               "data": {
                 "minSize": 24,
                 "width": 284.6,
-                "height": 50.4
+                "height": 50
               },
               "relatedNodes": [],
               "impact": "serious",
-              "message": "Control has sufficient size (284.6px by 50.4px, should be at least 24px by 24px)"
+              "message": "Control has sufficient size (284.6px by 50px, should be at least 24px by 24px)"
             },
             {
               "id": "target-offset",
@@ -17403,12 +17403,12 @@
               "id": "target-size",
               "data": {
                 "minSize": 24,
-                "width": 485.4,
+                "width": 491.3,
                 "height": 44
               },
               "relatedNodes": [],
               "impact": "serious",
-              "message": "Control has sufficient size (485.4px by 44px, should be at least 24px by 24px)"
+              "message": "Control has sufficient size (491.3px by 44px, should be at least 24px by 24px)"
             },
             {
               "id": "target-offset",
@@ -17435,12 +17435,12 @@
               "id": "target-size",
               "data": {
                 "minSize": 24,
-                "width": 501.4,
-                "height": 67.2
+                "width": 507.3,
+                "height": 68
               },
               "relatedNodes": [],
               "impact": "serious",
-              "message": "Control has sufficient size (501.4px by 67.2px, should be at least 24px by 24px)"
+              "message": "Control has sufficient size (507.3px by 68px, should be at least 24px by 24px)"
             },
             {
               "id": "target-offset",
@@ -17760,7 +17760,7 @@
               },
               "relatedNodes": [
                 {
-                  "html": "<div class=\"item \" style=\"--block-carousel-content-max-width: 60%; height: 454px; cursor: pointer;\" onclick=\"window.open('https://cleanpoweralliance.org/es/reembolso-por-almacenamiento-solar/', '_blank');\">",
+                  "html": "<div class=\"item \" style=\"--block-carousel-content-max-width: 37%; height: 454px; cursor: pointer;\" onclick=\"window.open('https://cleanpoweralliance.org/es/solar-and-battery-access-espanol/', '_blank');\">",
                   "target": [
                     ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-stage-outer.owl-height > .owl-stage > .active.owl-item > .item"
                   ]
@@ -17773,7 +17773,7 @@
           "all": [],
           "none": [],
           "impact": "serious",
-          "html": "<div class=\"heading\">\n\t\t\t\t\t\t\tReembolso por almacenamiento solar\t\t\t\t\t\t</div>",
+          "html": "<div class=\"heading\">\n\t\t\t\t\t\t\tEl programa Solar and Battery Access\t\t\t\t\t\t</div>",
           "target": [
             ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-stage-outer.owl-height > .owl-stage > .active.owl-item > .item > .block-carousel-content > .block-carousel-content-inner.w-100 > .heading"
           ],
@@ -17791,7 +17791,7 @@
               },
               "relatedNodes": [
                 {
-                  "html": "<div class=\"item \" style=\"--block-carousel-content-max-width: 60%; height: 454px; cursor: pointer;\" onclick=\"window.open('https://cleanpoweralliance.org/es/reembolso-por-almacenamiento-solar/', '_blank');\">",
+                  "html": "<div class=\"item \" style=\"--block-carousel-content-max-width: 37%; height: 454px; cursor: pointer;\" onclick=\"window.open('https://cleanpoweralliance.org/es/solar-and-battery-access-espanol/', '_blank');\">",
                   "target": [
                     ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-stage-outer.owl-height > .owl-stage > .active.owl-item > .item"
                   ]
@@ -17804,7 +17804,7 @@
           "all": [],
           "none": [],
           "impact": "serious",
-          "html": "<p>Los clientes residenciales de CPA que instalen un sistema de almacenamiento de batería solar pueden solicitar un reembolso de $750 con $250 adicionales para clientes elegibles por ingresos.</p>",
+          "html": "<p>Los clientes con ingresos que los califican pueden acceder a un sistema de energía solar y de baterías sin costos de compra o instalación.</p>",
           "target": [
             ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-stage-outer.owl-height > .owl-stage > .active.owl-item > .item > .block-carousel-content > .block-carousel-content-inner.w-100 > .description.mb-30 > p"
           ],
@@ -17822,7 +17822,7 @@
               },
               "relatedNodes": [
                 {
-                  "html": "<div class=\"item \" style=\"--block-carousel-content-max-width: 60%; height: 454px; cursor: pointer;\" onclick=\"window.open('https://cleanpoweralliance.org/es/reembolso-por-almacenamiento-solar/', '_blank');\">",
+                  "html": "<div class=\"item \" style=\"--block-carousel-content-max-width: 37%; height: 454px; cursor: pointer;\" onclick=\"window.open('https://cleanpoweralliance.org/es/solar-and-battery-access-espanol/', '_blank');\">",
                   "target": [
                     ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-stage-outer.owl-height > .owl-stage > .active.owl-item > .item"
                   ]
@@ -17835,9 +17835,9 @@
           "all": [],
           "none": [],
           "impact": "serious",
-          "html": "<a href=\"#\" class=\"btn btn-secondary-gradient justify-content-center \">\n\t\t\t\t\t\t\t\tAprende más\t\t\t\t\t\t\t</a>",
+          "html": "<a href=\"https://cleanpoweralliance.org/es/solar-and-battery-access-espanol/\" class=\"btn btn-secondary-gradient justify-content-center \">\n\t\t\t\t\t\t\t\tObtenga más información\t\t\t\t\t\t\t</a>",
           "target": [
-            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-stage-outer.owl-height > .owl-stage > .active.owl-item > .item > .block-carousel-content > .block-carousel-content-inner.w-100 > .button > .btn-secondary-gradient.btn[href=\"#\"]"
+            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-stage-outer.owl-height > .owl-stage > .active.owl-item > .item > .block-carousel-content > .block-carousel-content-inner.w-100 > .button > .btn-secondary-gradient.btn.justify-content-center"
           ],
           "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
         },
@@ -17953,9 +17953,9 @@
           "all": [],
           "none": [],
           "impact": "critical",
-          "html": "<button role=\"button\" class=\"owl-dot\"><span></span></button>",
+          "html": "<button role=\"button\" class=\"owl-dot active\"><span></span></button>",
           "target": [
-            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-dots > .owl-dot:nth-child(1)"
+            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-dots > .active.owl-dot"
           ],
           "failureSummary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
         },
@@ -18016,9 +18016,9 @@
           "all": [],
           "none": [],
           "impact": "critical",
-          "html": "<button role=\"button\" class=\"owl-dot active\"><span></span></button>",
+          "html": "<button role=\"button\" class=\"owl-dot\"><span></span></button>",
           "target": [
-            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-dots > .active.owl-dot"
+            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-dots > .owl-dot:nth-child(2)"
           ],
           "failureSummary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
         },
@@ -18245,7 +18245,7 @@
               },
               "relatedNodes": [
                 {
-                  "html": "<body class=\"wp-singular page-template-default page page-id-23838 wp-theme-generator wp-child-theme-generator-child page-espanol elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-23838 e--ua-blink e--ua-chrome e--ua-webkit loader_remove\" data-elementor-device-mode=\"tablet_extra\">",
+                  "html": "<body class=\"wp-singular page-template-default page page-id-23838 wp-theme-generator wp-child-theme-generator-child page-espanol elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-23838 e--ua-blink e--ua-webkit\" data-elementor-device-mode=\"tablet_extra\">",
                   "target": [
                     "body"
                   ]
@@ -18279,7 +18279,7 @@
               },
               "relatedNodes": [
                 {
-                  "html": "<body class=\"wp-singular page-template-default page page-id-23838 wp-theme-generator wp-child-theme-generator-child page-espanol elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-23838 e--ua-blink e--ua-chrome e--ua-webkit loader_remove\" data-elementor-device-mode=\"tablet_extra\">",
+                  "html": "<body class=\"wp-singular page-template-default page page-id-23838 wp-theme-generator wp-child-theme-generator-child page-espanol elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-23838 e--ua-blink e--ua-webkit\" data-elementor-device-mode=\"tablet_extra\">",
                   "target": [
                     "body"
                   ]
@@ -18313,7 +18313,7 @@
               },
               "relatedNodes": [
                 {
-                  "html": "<body class=\"wp-singular page-template-default page page-id-23838 wp-theme-generator wp-child-theme-generator-child page-espanol elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-23838 e--ua-blink e--ua-chrome e--ua-webkit loader_remove\" data-elementor-device-mode=\"tablet_extra\">",
+                  "html": "<body class=\"wp-singular page-template-default page page-id-23838 wp-theme-generator wp-child-theme-generator-child page-espanol elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-23838 e--ua-blink e--ua-webkit\" data-elementor-device-mode=\"tablet_extra\">",
                   "target": [
                     "body"
                   ]
@@ -18347,7 +18347,7 @@
               },
               "relatedNodes": [
                 {
-                  "html": "<body class=\"wp-singular page-template-default page page-id-23838 wp-theme-generator wp-child-theme-generator-child page-espanol elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-23838 e--ua-blink e--ua-chrome e--ua-webkit loader_remove\" data-elementor-device-mode=\"tablet_extra\">",
+                  "html": "<body class=\"wp-singular page-template-default page page-id-23838 wp-theme-generator wp-child-theme-generator-child page-espanol elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-23838 e--ua-blink e--ua-webkit\" data-elementor-device-mode=\"tablet_extra\">",
                   "target": [
                     "body"
                   ]
@@ -18381,7 +18381,7 @@
               },
               "relatedNodes": [
                 {
-                  "html": "<body class=\"wp-singular page-template-default page page-id-23838 wp-theme-generator wp-child-theme-generator-child page-espanol elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-23838 e--ua-blink e--ua-chrome e--ua-webkit loader_remove\" data-elementor-device-mode=\"tablet_extra\">",
+                  "html": "<body class=\"wp-singular page-template-default page page-id-23838 wp-theme-generator wp-child-theme-generator-child page-espanol elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-23838 e--ua-blink e--ua-webkit\" data-elementor-device-mode=\"tablet_extra\">",
                   "target": [
                     "body"
                   ]
@@ -18622,55 +18622,9 @@
               },
               "relatedNodes": [
                 {
-                  "html": "<button role=\"button\" class=\"owl-dot active\"><span></span></button>",
-                  "target": [
-                    ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-dots > .active.owl-dot"
-                  ]
-                }
-              ],
-              "impact": "serious",
-              "message": "Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 4px instead of at least 24px."
-            }
-          ],
-          "all": [],
-          "none": [],
-          "impact": "serious",
-          "html": "<button role=\"button\" class=\"owl-dot\"><span></span></button>",
-          "target": [
-            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-dots > .owl-dot:nth-child(1)"
-          ],
-          "failureSummary": "Fix any of the following:\n  Target has insufficient size (14px by 6px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 4px instead of at least 24px."
-        },
-        {
-          "any": [
-            {
-              "id": "target-size",
-              "data": {
-                "minSize": 24,
-                "width": 14,
-                "height": 6
-              },
-              "relatedNodes": [],
-              "impact": "serious",
-              "message": "Target has insufficient size (14px by 6px, should be at least 24px by 24px)"
-            },
-            {
-              "id": "target-offset",
-              "data": {
-                "closestOffset": 4,
-                "minOffset": 24
-              },
-              "relatedNodes": [
-                {
                   "html": "<button role=\"button\" class=\"owl-dot\"><span></span></button>",
                   "target": [
-                    ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-dots > .owl-dot:nth-child(1)"
-                  ]
-                },
-                {
-                  "html": "<button role=\"button\" class=\"owl-dot\"><span></span></button>",
-                  "target": [
-                    ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-dots > .owl-dot:nth-child(3)"
+                    ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-dots > .owl-dot:nth-child(2)"
                   ]
                 }
               ],
@@ -18711,6 +18665,52 @@
                   "html": "<button role=\"button\" class=\"owl-dot active\"><span></span></button>",
                   "target": [
                     ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-dots > .active.owl-dot"
+                  ]
+                },
+                {
+                  "html": "<button role=\"button\" class=\"owl-dot\"><span></span></button>",
+                  "target": [
+                    ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-dots > .owl-dot:nth-child(3)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 4px instead of at least 24px."
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<button role=\"button\" class=\"owl-dot\"><span></span></button>",
+          "target": [
+            ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-dots > .owl-dot:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Target has insufficient size (14px by 6px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 4px instead of at least 24px."
+        },
+        {
+          "any": [
+            {
+              "id": "target-size",
+              "data": {
+                "minSize": 24,
+                "width": 14,
+                "height": 6
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Target has insufficient size (14px by 6px, should be at least 24px by 24px)"
+            },
+            {
+              "id": "target-offset",
+              "data": {
+                "closestOffset": 4,
+                "minOffset": 24
+              },
+              "relatedNodes": [
+                {
+                  "html": "<button role=\"button\" class=\"owl-dot\"><span></span></button>",
+                  "target": [
+                    ".elementor-element-10f7e65c > .elementor-widget-container > .block-carousel > .block-carousel-slides.owl-carousel.owl-theme > .owl-dots > .owl-dot:nth-child(2)"
                   ]
                 },
                 {

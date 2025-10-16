@@ -7,13 +7,13 @@
     "name": "axe"
   },
   "testEnvironment": {
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/141.0.7390.37 Safari/537.36",
     "windowWidth": 1366,
     "windowHeight": 900,
     "orientationAngle": 0,
     "orientationType": "landscape-primary"
   },
-  "timestamp": "2025-10-14T23:01:55.967Z",
+  "timestamp": "2025-10-16T18:10:16.831Z",
   "url": "https://cleanpoweralliance.org/sun-storage-rebate/",
   "toolOptions": {
     "runOnly": {
@@ -824,7 +824,7 @@
           "all": [],
           "none": [],
           "impact": null,
-          "html": "<body class=\"wp-singular page-template page-template-page-template page-template-full-width page-template-page-templatefull-width-php page page-id-46089 wp-theme-generator wp-child-theme-generator-child page-sun-storage-rebate elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-46089 e--ua-blink e--ua-chrome e--ua-webkit loader_remove\" data-elementor-device-mode=\"tablet_extra\">",
+          "html": "<body class=\"wp-singular page-template page-template-page-template page-template-full-width page-template-page-templatefull-width-php page page-id-46089 wp-theme-generator wp-child-theme-generator-child page-sun-storage-rebate elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-46089 e--ua-blink e--ua-webkit loader_remove\" data-elementor-device-mode=\"tablet_extra\">",
           "target": [
             "body"
           ]
@@ -1866,12 +1866,12 @@
           ],
           "none": [],
           "impact": null,
-          "html": "<div aria-hidden=\"true\" class=\"icon-container\"><!--?lit$155789125$--><calcite-icon class=\"  \" aria-hidden=\"true\" scale=\"s\" icon=\"ellipsis\" calcite-hydrated=\"\"></calcite-icon><!--?lit$155789125$--><div class=\" slot-container \"><slot></slot></div></div>",
+          "html": "<div aria-hidden=\"true\" class=\"icon-container\"><!--?lit$084836942$--><calcite-icon class=\"  \" aria-hidden=\"true\" scale=\"s\" icon=\"ellipsis\" calcite-hydrated=\"\"></calcite-icon><!--?lit$084836942$--><div class=\" slot-container \"><slot></slot></div></div>",
           "target": [
             "iframe[width=\"400\"]",
             [
               "#printPanel",
-              "#calcite-action-menu-b40231f9-a3f0-bc4c-43a1-6d333bb3d0e9-menu-button",
+              "#calcite-action-menu-1b8126d8-b44a-1bf9-2380-ce4748055d73-menu-button",
               ".icon-container[aria-hidden=\"true\"]"
             ]
           ]
@@ -1903,7 +1903,7 @@
           ],
           "none": [],
           "impact": null,
-          "html": "<div aria-hidden=\"true\" class=\"icon-container\"><!--?lit$155789125$--><calcite-icon class=\"  \" aria-hidden=\"true\" scale=\"s\" icon=\"x\" calcite-hydrated=\"\"></calcite-icon><!--?lit$155789125$--><div class=\" slot-container \"><slot></slot></div></div>",
+          "html": "<div aria-hidden=\"true\" class=\"icon-container\"><!--?lit$084836942$--><calcite-icon class=\"  \" aria-hidden=\"true\" scale=\"s\" icon=\"x\" calcite-hydrated=\"\"></calcite-icon><!--?lit$084836942$--><div class=\" slot-container \"><slot></slot></div></div>",
           "target": [
             "iframe[width=\"400\"]",
             [
@@ -2900,7 +2900,7 @@
           ],
           "none": [],
           "impact": null,
-          "html": "<div class=\"owl-stage\" style=\"transform: translate3d(0px, 0px, 0px); transition: all; width: 1352px;\">",
+          "html": "<div class=\"owl-stage\" style=\"transform: translate3d(0px, 0px, 0px); transition: all; width: 1366px;\">",
           "target": [
             ".owl-stage"
           ]
@@ -2932,7 +2932,7 @@
           ],
           "none": [],
           "impact": null,
-          "html": "<div class=\"owl-item active\" style=\"width: 1351.2px;\">",
+          "html": "<div class=\"owl-item active\" style=\"width: 1366px;\">",
           "target": [
             ".owl-item"
           ]
@@ -3092,7 +3092,7 @@
           ],
           "none": [],
           "impact": null,
-          "html": "<div class=\"stratum-vertical-timeline stratum-vertical-timeline--align-top\" data-animation=\"slideInSides\" style=\"height: 1230.7px; overflow: hidden;\">",
+          "html": "<div class=\"stratum-vertical-timeline stratum-vertical-timeline--align-top\" data-animation=\"slideInSides\" style=\"height: 1228.5px; overflow: hidden;\">",
           "target": [
             ".stratum-vertical-timeline"
           ]
@@ -3124,7 +3124,7 @@
           ],
           "none": [],
           "impact": null,
-          "html": "<div class=\"stratum-vertical-timeline__line\" style=\"height: 597.4px; top: 20px;\">\n        <div class=\"stratum-vertical-timeline__line-progress\" style=\"height: 0px;\"></div>\n    </div>",
+          "html": "<div class=\"stratum-vertical-timeline__line\" style=\"height: 596px; top: 20px;\">\n        <div class=\"stratum-vertical-timeline__line-progress\" style=\"height: 0px;\"></div>\n    </div>",
           "target": [
             ".stratum-vertical-timeline__line"
           ]
@@ -3252,7 +3252,7 @@
           ],
           "none": [],
           "impact": null,
-          "html": "<div class=\"stratum-vertical-timeline-item card-chess elementor-repeater-item-620897c is-hidden\" style=\"top: -269px;\">",
+          "html": "<div class=\"stratum-vertical-timeline-item card-chess elementor-repeater-item-620897c is-hidden\" style=\"top: -268px;\">",
           "target": [
             ".elementor-repeater-item-620897c"
           ]
@@ -5508,7 +5508,7 @@
           "any": [
             {
               "id": "duplicate-id-aria",
-              "data": "calcite-action-de9db244-315e-ae00-a8cb-54ca03b65ef0-button",
+              "data": "calcite-action-9a3bba8c-0a1c-74ab-9213-2fdd86f4ca31-button",
               "relatedNodes": [],
               "impact": "critical",
               "message": "Document has no elements referenced with ARIA or labels that share the same id attribute"
@@ -5517,13 +5517,13 @@
           "all": [],
           "none": [],
           "impact": null,
-          "html": "<button aria-busy=\"false\" aria-label=\"Options\" aria-pressed=\"false\" class=\" button \" id=\"calcite-action-de9db244-315e-ae00-a8cb-54ca03b65ef0-button\" tabindex=\"0\">",
+          "html": "<button aria-busy=\"false\" aria-label=\"Options\" aria-pressed=\"false\" class=\" button \" id=\"calcite-action-9a3bba8c-0a1c-74ab-9213-2fdd86f4ca31-button\" tabindex=\"0\">",
           "target": [
             "iframe[width=\"400\"]",
             [
               "#printPanel",
-              "#calcite-action-menu-b40231f9-a3f0-bc4c-43a1-6d333bb3d0e9-menu-button",
-              "#calcite-action-de9db244-315e-ae00-a8cb-54ca03b65ef0-button"
+              "#calcite-action-menu-1b8126d8-b44a-1bf9-2380-ce4748055d73-menu-button",
+              "#calcite-action-9a3bba8c-0a1c-74ab-9213-2fdd86f4ca31-button"
             ]
           ]
         },
@@ -5531,7 +5531,7 @@
           "any": [
             {
               "id": "duplicate-id-aria",
-              "data": "calcite-action-menu-b40231f9-a3f0-bc4c-43a1-6d333bb3d0e9-menu",
+              "data": "calcite-action-menu-1b8126d8-b44a-1bf9-2380-ce4748055d73-menu",
               "relatedNodes": [],
               "impact": "critical",
               "message": "Document has no elements referenced with ARIA or labels that share the same id attribute"
@@ -5540,13 +5540,13 @@
           "all": [],
           "none": [],
           "impact": null,
-          "html": "<div role=\"menu\" tabindex=\"-1\" class=\"menu\" id=\"calcite-action-menu-b40231f9-a3f0-bc4c-43a1-6d333bb3d0e9-menu\" aria-labelledby=\"calcite-action-menu-b40231f9-a3f0-bc4c-43a1-6d333bb3d0e9-menu-button\"><slot></slot></div>",
+          "html": "<div role=\"menu\" tabindex=\"-1\" class=\"menu\" id=\"calcite-action-menu-1b8126d8-b44a-1bf9-2380-ce4748055d73-menu\" aria-labelledby=\"calcite-action-menu-1b8126d8-b44a-1bf9-2380-ce4748055d73-menu-button\"><slot></slot></div>",
           "target": [
             "iframe[width=\"400\"]",
             [
               "#printPanel",
               "calcite-action-menu",
-              "#calcite-action-menu-b40231f9-a3f0-bc4c-43a1-6d333bb3d0e9-menu"
+              "#calcite-action-menu-1b8126d8-b44a-1bf9-2380-ce4748055d73-menu"
             ]
           ]
         },
@@ -5554,7 +5554,7 @@
           "any": [
             {
               "id": "duplicate-id-aria",
-              "data": "calcite-action-e85dd73e-dd5b-9584-60f9-d047342f10a2-button",
+              "data": "calcite-action-54b40cb5-c13a-4043-b292-ef81190fc2ef-button",
               "relatedNodes": [],
               "impact": "critical",
               "message": "Document has no elements referenced with ARIA or labels that share the same id attribute"
@@ -5563,13 +5563,13 @@
           "all": [],
           "none": [],
           "impact": null,
-          "html": "<button aria-busy=\"false\" aria-label=\"Close\" aria-pressed=\"false\" class=\" button \" id=\"calcite-action-e85dd73e-dd5b-9584-60f9-d047342f10a2-button\" tabindex=\"0\">",
+          "html": "<button aria-busy=\"false\" aria-label=\"Close\" aria-pressed=\"false\" class=\" button \" id=\"calcite-action-54b40cb5-c13a-4043-b292-ef81190fc2ef-button\" tabindex=\"0\">",
           "target": [
             "iframe[width=\"400\"]",
             [
               "#printPanel",
               "#close",
-              "#calcite-action-e85dd73e-dd5b-9584-60f9-d047342f10a2-button"
+              "#calcite-action-54b40cb5-c13a-4043-b292-ef81190fc2ef-button"
             ]
           ]
         },
@@ -6519,9 +6519,9 @@
             }
           ],
           "impact": null,
-          "html": "<a href=\"#\" class=\"btn btn-secondary-gradient justify-content-center \">\n\t\t\t\t\t\t\t\tApply Today\t\t\t\t\t\t\t</a>",
+          "html": "<a href=\"https://cleanpoweralliance.org/sun-storage-rebate/application\" class=\"btn btn-secondary-gradient justify-content-center \">\n\t\t\t\t\t\t\t\tApply Today\t\t\t\t\t\t\t</a>",
           "target": [
-            "a[href=\"#\"]"
+            ".button > .btn-secondary-gradient.justify-content-center.btn"
           ]
         },
         {
@@ -8552,11 +8552,11 @@
               "data": {
                 "minSize": 24,
                 "width": 180,
-                "height": 55.6
+                "height": 56
               },
               "relatedNodes": [],
               "impact": "serious",
-              "message": "Control has sufficient size (180px by 55.6px, should be at least 24px by 24px)"
+              "message": "Control has sufficient size (180px by 56px, should be at least 24px by 24px)"
             },
             {
               "id": "target-offset",
@@ -8572,9 +8572,9 @@
           "all": [],
           "none": [],
           "impact": null,
-          "html": "<a href=\"#\" class=\"btn btn-secondary-gradient justify-content-center \">\n\t\t\t\t\t\t\t\tApply Today\t\t\t\t\t\t\t</a>",
+          "html": "<a href=\"https://cleanpoweralliance.org/sun-storage-rebate/application\" class=\"btn btn-secondary-gradient justify-content-center \">\n\t\t\t\t\t\t\t\tApply Today\t\t\t\t\t\t\t</a>",
           "target": [
-            "a[href=\"#\"]"
+            ".button > .btn-secondary-gradient.justify-content-center.btn"
           ]
         },
         {
@@ -8647,12 +8647,12 @@
               "id": "target-size",
               "data": {
                 "minSize": 24,
-                "width": 316.6,
-                "height": 50.3
+                "width": 317,
+                "height": 50.7
               },
               "relatedNodes": [],
               "impact": "serious",
-              "message": "Control has sufficient size (316.6px by 50.3px, should be at least 24px by 24px)"
+              "message": "Control has sufficient size (317px by 50.7px, should be at least 24px by 24px)"
             },
             {
               "id": "target-offset",
@@ -8679,12 +8679,12 @@
               "id": "target-size",
               "data": {
                 "minSize": 24,
-                "width": 293.8,
-                "height": 50.3
+                "width": 294.2,
+                "height": 50.7
               },
               "relatedNodes": [],
               "impact": "serious",
-              "message": "Control has sufficient size (293.8px by 50.3px, should be at least 24px by 24px)"
+              "message": "Control has sufficient size (294.2px by 50.7px, should be at least 24px by 24px)"
             },
             {
               "id": "target-offset",
@@ -8711,12 +8711,12 @@
               "id": "target-size",
               "data": {
                 "minSize": 24,
-                "width": 254.1,
-                "height": 63.6
+                "width": 254.5,
+                "height": 64
               },
               "relatedNodes": [],
               "impact": "serious",
-              "message": "Control has sufficient size (254.1px by 63.6px, should be at least 24px by 24px)"
+              "message": "Control has sufficient size (254.5px by 64px, should be at least 24px by 24px)"
             },
             {
               "id": "target-offset",
@@ -8744,11 +8744,11 @@
               "data": {
                 "minSize": 24,
                 "width": 560,
-                "height": 72.8
+                "height": 73
               },
               "relatedNodes": [],
               "impact": "serious",
-              "message": "Control has sufficient size (560px by 72.8px, should be at least 24px by 24px)"
+              "message": "Control has sufficient size (560px by 73px, should be at least 24px by 24px)"
             },
             {
               "id": "target-offset",
@@ -8776,11 +8776,11 @@
               "data": {
                 "minSize": 24,
                 "width": 560,
-                "height": 72.8
+                "height": 73
               },
               "relatedNodes": [],
               "impact": "serious",
-              "message": "Control has sufficient size (560px by 72.8px, should be at least 24px by 24px)"
+              "message": "Control has sufficient size (560px by 73px, should be at least 24px by 24px)"
             },
             {
               "id": "target-offset",
@@ -8807,12 +8807,12 @@
               "id": "target-size",
               "data": {
                 "minSize": 24,
-                "width": 447.5,
-                "height": 49.6
+                "width": 447.9,
+                "height": 50
               },
               "relatedNodes": [],
               "impact": "serious",
-              "message": "Control has sufficient size (447.5px by 49.6px, should be at least 24px by 24px)"
+              "message": "Control has sufficient size (447.9px by 50px, should be at least 24px by 24px)"
             },
             {
               "id": "target-offset",
@@ -8839,12 +8839,12 @@
               "id": "target-size",
               "data": {
                 "minSize": 24,
-                "width": 144.3,
-                "height": 49.6
+                "width": 144.7,
+                "height": 50
               },
               "relatedNodes": [],
               "impact": "serious",
-              "message": "Control has sufficient size (144.3px by 49.6px, should be at least 24px by 24px)"
+              "message": "Control has sufficient size (144.7px by 50px, should be at least 24px by 24px)"
             },
             {
               "id": "target-offset",
@@ -8871,12 +8871,12 @@
               "id": "target-size",
               "data": {
                 "minSize": 24,
-                "width": 147.9,
-                "height": 49.6
+                "width": 148.3,
+                "height": 50
               },
               "relatedNodes": [],
               "impact": "serious",
-              "message": "Control has sufficient size (147.9px by 49.6px, should be at least 24px by 24px)"
+              "message": "Control has sufficient size (148.3px by 50px, should be at least 24px by 24px)"
             },
             {
               "id": "target-offset",
@@ -8903,12 +8903,12 @@
               "id": "target-size",
               "data": {
                 "minSize": 24,
-                "width": 299.8,
+                "width": 304.2,
                 "height": 79
               },
               "relatedNodes": [],
               "impact": "serious",
-              "message": "Control has sufficient size (299.8px by 79px, should be at least 24px by 24px)"
+              "message": "Control has sufficient size (304.2px by 79px, should be at least 24px by 24px)"
             },
             {
               "id": "target-offset",
@@ -9095,12 +9095,12 @@
               "id": "target-size",
               "data": {
                 "minSize": 24,
-                "width": 485.4,
+                "width": 491.3,
                 "height": 44
               },
               "relatedNodes": [],
               "impact": "serious",
-              "message": "Control has sufficient size (485.4px by 44px, should be at least 24px by 24px)"
+              "message": "Control has sufficient size (491.3px by 44px, should be at least 24px by 24px)"
             },
             {
               "id": "target-offset",
@@ -9127,12 +9127,12 @@
               "id": "target-size",
               "data": {
                 "minSize": 24,
-                "width": 501.4,
-                "height": 67.2
+                "width": 507.3,
+                "height": 68
               },
               "relatedNodes": [],
               "impact": "serious",
-              "message": "Control has sufficient size (501.4px by 67.2px, should be at least 24px by 24px)"
+              "message": "Control has sufficient size (507.3px by 68px, should be at least 24px by 24px)"
             },
             {
               "id": "target-offset",
@@ -9672,9 +9672,9 @@
           "all": [],
           "none": [],
           "impact": "serious",
-          "html": "<a href=\"#\" class=\"btn btn-secondary-gradient justify-content-center \">\n\t\t\t\t\t\t\t\tApply Today\t\t\t\t\t\t\t</a>",
+          "html": "<a href=\"https://cleanpoweralliance.org/sun-storage-rebate/application\" class=\"btn btn-secondary-gradient justify-content-center \">\n\t\t\t\t\t\t\t\tApply Today\t\t\t\t\t\t\t</a>",
           "target": [
-            "a[href=\"#\"]"
+            ".button > .btn-secondary-gradient.justify-content-center.btn"
           ],
           "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
         },
@@ -10046,7 +10046,7 @@
               },
               "relatedNodes": [
                 {
-                  "html": "<body class=\"wp-singular page-template page-template-page-template page-template-full-width page-template-page-templatefull-width-php page page-id-46089 wp-theme-generator wp-child-theme-generator-child page-sun-storage-rebate elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-46089 e--ua-blink e--ua-chrome e--ua-webkit loader_remove\" data-elementor-device-mode=\"tablet_extra\">",
+                  "html": "<body class=\"wp-singular page-template page-template-page-template page-template-full-width page-template-page-templatefull-width-php page page-id-46089 wp-theme-generator wp-child-theme-generator-child page-sun-storage-rebate elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-46089 e--ua-blink e--ua-webkit loader_remove\" data-elementor-device-mode=\"tablet_extra\">",
                   "target": [
                     "body"
                   ]
@@ -10080,7 +10080,7 @@
               },
               "relatedNodes": [
                 {
-                  "html": "<body class=\"wp-singular page-template page-template-page-template page-template-full-width page-template-page-templatefull-width-php page page-id-46089 wp-theme-generator wp-child-theme-generator-child page-sun-storage-rebate elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-46089 e--ua-blink e--ua-chrome e--ua-webkit loader_remove\" data-elementor-device-mode=\"tablet_extra\">",
+                  "html": "<body class=\"wp-singular page-template page-template-page-template page-template-full-width page-template-page-templatefull-width-php page page-id-46089 wp-theme-generator wp-child-theme-generator-child page-sun-storage-rebate elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-46089 e--ua-blink e--ua-webkit loader_remove\" data-elementor-device-mode=\"tablet_extra\">",
                   "target": [
                     "body"
                   ]
@@ -10114,7 +10114,7 @@
               },
               "relatedNodes": [
                 {
-                  "html": "<body class=\"wp-singular page-template page-template-page-template page-template-full-width page-template-page-templatefull-width-php page page-id-46089 wp-theme-generator wp-child-theme-generator-child page-sun-storage-rebate elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-46089 e--ua-blink e--ua-chrome e--ua-webkit loader_remove\" data-elementor-device-mode=\"tablet_extra\">",
+                  "html": "<body class=\"wp-singular page-template page-template-page-template page-template-full-width page-template-page-templatefull-width-php page page-id-46089 wp-theme-generator wp-child-theme-generator-child page-sun-storage-rebate elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-46089 e--ua-blink e--ua-webkit loader_remove\" data-elementor-device-mode=\"tablet_extra\">",
                   "target": [
                     "body"
                   ]
@@ -10148,7 +10148,7 @@
               },
               "relatedNodes": [
                 {
-                  "html": "<body class=\"wp-singular page-template page-template-page-template page-template-full-width page-template-page-templatefull-width-php page page-id-46089 wp-theme-generator wp-child-theme-generator-child page-sun-storage-rebate elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-46089 e--ua-blink e--ua-chrome e--ua-webkit loader_remove\" data-elementor-device-mode=\"tablet_extra\">",
+                  "html": "<body class=\"wp-singular page-template page-template-page-template page-template-full-width page-template-page-templatefull-width-php page page-id-46089 wp-theme-generator wp-child-theme-generator-child page-sun-storage-rebate elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-46089 e--ua-blink e--ua-webkit loader_remove\" data-elementor-device-mode=\"tablet_extra\">",
                   "target": [
                     "body"
                   ]
@@ -10330,7 +10330,7 @@
                   ]
                 },
                 {
-                  "html": "<body class=\"wp-singular page-template page-template-page-template page-template-full-width page-template-page-templatefull-width-php page page-id-46089 wp-theme-generator wp-child-theme-generator-child page-sun-storage-rebate elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-46089 e--ua-blink e--ua-chrome e--ua-webkit loader_remove\" data-elementor-device-mode=\"tablet_extra\">",
+                  "html": "<body class=\"wp-singular page-template page-template-page-template page-template-full-width page-template-page-templatefull-width-php page page-id-46089 wp-theme-generator wp-child-theme-generator-child page-sun-storage-rebate elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-46089 e--ua-blink e--ua-webkit loader_remove\" data-elementor-device-mode=\"tablet_extra\">",
                   "target": [
                     "body"
                   ]
@@ -10370,7 +10370,7 @@
                   ]
                 },
                 {
-                  "html": "<body class=\"wp-singular page-template page-template-page-template page-template-full-width page-template-page-templatefull-width-php page page-id-46089 wp-theme-generator wp-child-theme-generator-child page-sun-storage-rebate elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-46089 e--ua-blink e--ua-chrome e--ua-webkit loader_remove\" data-elementor-device-mode=\"tablet_extra\">",
+                  "html": "<body class=\"wp-singular page-template page-template-page-template page-template-full-width page-template-page-templatefull-width-php page page-id-46089 wp-theme-generator wp-child-theme-generator-child page-sun-storage-rebate elementor-default elementor-template-full-width elementor-kit-22121 elementor-page elementor-page-46089 e--ua-blink e--ua-webkit loader_remove\" data-elementor-device-mode=\"tablet_extra\">",
                   "target": [
                     "body"
                   ]
